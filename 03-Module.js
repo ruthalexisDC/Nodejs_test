@@ -1,0 +1,10 @@
+// CommonJS, every file is module (by default)
+// Modules - Encapsulated Code (only share minimum)
+const names = require('./04-Name')
+const sayHi = require('./05-Utils')
+const data = require('./06-Alternative-flavor')
+require('./07-Mind-granede')
+
+// sayHi('susan')
+// sayHi(names.john)
+// sayHi(names.peter)
